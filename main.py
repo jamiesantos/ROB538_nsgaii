@@ -14,7 +14,7 @@ REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
 # Add the repository root to the Python path
 sys.path.insert(0, REPO_ROOT)
 
-import algorithms.NSGAII as NSGAII
+import algorithms.NSGAII_biased as NSGAII
 
 if __name__ == '__main__':
     assert len(sys.argv) == 8, "Correct usage: python alg_name domain_name data_dirpath alg_config env_config seed label traj_write_freq"
