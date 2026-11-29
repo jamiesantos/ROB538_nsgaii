@@ -14,16 +14,12 @@ from concurrent.futures import ProcessPoolExecutor
 # ----------------------------
 DATA_ROOT = "data"
 #SEEDS = {1, 2, 3, 4, 5, 6, 7}   # or "all"
-SEEDS = "1 2 3 4 5 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 "
+SEEDS = "1"
 
 experiments = {
-    "no entropy"        : ["A2_P4_B0_"],
-    "beta = 0.05"       : ["A2_P4_B0p05_"],
+    "no biasing"        : ["A3_P6_S0_"],
 }
 
-
-#     "beta = 0.3"        : ["A2_P4_B0p3_"]
-#hv_indicator = HV(ref_point=np.array([1,1]))
 hv_indicator = HV(ref_point=np.array([0,0]))
 # ----------------------------
 # 2. HV computation

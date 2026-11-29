@@ -8,8 +8,7 @@ import pygmo as pg
 DATA_ROOT = "data"
 
 experiments = {
-    "B=0.0"  : ["A4_P8_B0_"],
-    "B=0.05"  : ["A4_P8_B0p05_"],
+    "no biasing"  : ["A3_P6_S0_"],
 }
 
 # ----------------------------
