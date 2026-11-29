@@ -17,7 +17,7 @@ sys.path.insert(0, REPO_ROOT)
 import algorithms.NSGAII as NSGAII
 
 if __name__ == '__main__':
-    assert len(sys.argv) == 9, "Correct usage: python alg_name domain_name data_dirpath alg_config env_config seed label traj_write_freq"
+    assert len(sys.argv) == 8, "Correct usage: python alg_name domain_name data_dirpath alg_config env_config seed label traj_write_freq"
    
     # Process the command line args
     alg_name = sys.argv[1]
